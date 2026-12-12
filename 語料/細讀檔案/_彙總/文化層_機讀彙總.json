@@ -1,0 +1,5436 @@
+{
+ "M01": {
+  "m": "M01",
+  "w": "W14",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "seg_end": 45,
+    "period": "當下",
+    "summary": "祖西到大炮台遇絡腮鬍子，穿越親見一六二二年戰事，歸返後感到仍是平常的大炮台",
+    "witness": "祖西、絡腮鬍子、姐姐",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 13,
+    "seg_end": 14,
+    "period": "長時段",
+    "summary": "荷蘭士兵出現於澳門城中",
+    "witness": "祖西（穿越）",
+    "narrator": "敘述者；人物 絡腮鬍子",
+    "evidential": "無",
+    "carrier": "無來源（穿越親見）",
+    "function": "情節",
+    "memory": "穿越所見"
+   },
+   {
+    "id": "E03",
+    "seg": 15,
+    "seg_end": 17,
+    "period": "長時段",
+    "summary": "葡國士兵於大炮台就位迎敵",
+    "witness": "祖西（穿越）",
+    "narrator": "敘述者；人物 絡腮鬍子",
+    "evidential": "無",
+    "carrier": "無來源（穿越親見）",
+    "function": "情節",
+    "memory": "穿越所見"
+   },
+   {
+    "id": "E04",
+    "seg": 18,
+    "seg_end": 22,
+    "period": "長時段",
+    "summary": "大炮台炮擊",
+    "witness": "祖西（穿越）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源（穿越親見）",
+    "function": "情節",
+    "memory": "穿越所見"
+   },
+   {
+    "id": "E05",
+    "seg": 28,
+    "period": "長時段",
+    "summary": "葡萄牙人定居澳門後成歐中貿易港口，獲利招妒",
+    "witness": "無",
+    "narrator": "人物 絡腮鬍子",
+    "evidential": "無",
+    "carrier": "口傳 絡腮鬍子與祖西",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E06",
+    "seg": 29,
+    "period": "長時段",
+    "summary": "荷蘭人欲奪澳門",
+    "witness": "無",
+    "narrator": "人物（發話者未標）",
+    "evidential": "無",
+    "carrier": "口傳",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E07",
+    "seg": 30,
+    "period": "長時段",
+    "summary": "一六二二年六月二十二日荷蘭第四次進攻澳門，十七艘軍艦、千餘士兵",
+    "witness": "祖西（穿越）",
+    "narrator": "人物 絡腮鬍子",
+    "evidential": "無",
+    "carrier": "口傳 絡腮鬍子與祖西；畫面穿越親見",
+    "function": "情節",
+    "memory": "穿越所見"
+   },
+   {
+    "id": "E08",
+    "seg": 31,
+    "seg_end": 34,
+    "period": "長時段",
+    "summary": "荷蘭士兵登炮台槍殺葡國炮手",
+    "witness": "祖西（穿越）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源（穿越親見）",
+    "function": "情節",
+    "memory": "穿越所見"
+   },
+   {
+    "id": "E09",
+    "seg": 37,
+    "seg_end": 39,
+    "period": "長時段",
+    "summary": "瀕死士兵託神父轉交紅寶石予妻，寶石落水窪，神父痛哭",
+    "witness": "祖西（穿越）",
+    "narrator": "敘述者；人物 士兵",
+    "evidential": "無",
+    "carrier": "無來源（穿越親見）",
+    "function": "情節",
+    "memory": "穿越所見"
+   },
+   {
+    "id": "E10",
+    "seg": 41,
+    "period": "長時段",
+    "summary": "耶穌會神父計算射程擊中火藥庫，守方勝，大炮台成戰役功臣",
+    "witness": "無",
+    "narrator": "人物 絡腮鬍子",
+    "evidential": "無",
+    "carrier": "口傳 絡腮鬍子與祖西",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 21,
+    "speaker": "絡腮鬍子",
+    "period": "當下（穿越之中）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 37,
+    "speaker": "士兵",
+    "period": "長時段（一六二二年戰後）",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 1,
+    "referent": "大炮台的洞口",
+    "state": "已拆改"
+   }
+  ],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 43,
+    "from": "長時段",
+    "to": "當下",
+    "link": "來歷",
+    "inside": true,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 36,
+    "event": "葡國士兵中槍倒下（一六二二年之戰）"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 28,
+    "event": "葡人定居澳門與貿易港口之來歷"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 30,
+    "event": "一六二二年葡荷之戰（日期、第四次、十七艘軍艦、千餘士兵）"
+   },
+   {
+    "id": "R04",
+    "kind": "候選",
+    "seg": 41,
+    "event": "耶穌會神父擊中火藥庫、大炮台為戰役功臣"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "在場",
+   "中西並處": "在場",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "平整",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 2,
+   "present_ref_count": 1,
+   "pretext_count": 0
+  }
+ },
+ "M02": {
+  "m": "M02",
+  "w": "W01",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 3,
+    "period": "當下",
+    "summary": "小飛馬來澳門尋小肥豬求變大，依錦囊在二龍喉公園助小斑馬、小鴨子，上松山尋天使不得，下山救肥貓貓，悟得自身獨特而不再自卑",
+    "witness": "小飛馬、小肥豬、小斑馬、小鴨子、天鵝姐姐、肥貓貓",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 1,
+    "period": "域外",
+    "summary": "小飛馬在森林因矮小自卑，求神醫不得，決定前往澳門",
+    "witness": "小飛馬、神醫",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E03",
+    "seg": 9,
+    "period": "域外",
+    "summary": "天鵝姐姐自述出外旅行時幾乎餓死",
+    "witness": "天鵝姐姐",
+    "narrator": "人物 天鵝姐姐",
+    "evidential": "無",
+    "carrier": "口傳 公園動物之間",
+    "function": "情節",
+    "memory": "不施（域外）"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 2,
+    "speaker": "敘述者（轉述小飛馬）",
+    "time": "未明",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 5,
+    "speaker": "人物 小肥豬",
+    "time": "未明",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 10,
+    "speaker": "人物 小飛馬（轉述小肥豬）",
+    "time": "未明",
+    "fulfilled": "未應驗"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 8,
+    "source": "安徒生〈醜小鴨〉",
+    "change": "結局：小鴨子不會變成天鵝；人物與地點改為二龍喉公園天鵝湖邊之小鴨子"
+   },
+   {
+    "id": "P02",
+    "seg": 14,
+    "source": "伊索寓言〈北風與太陽〉",
+    "change": "地點改為二龍喉公園纜車支柱旁；對象由旅人改為肥貓貓；結局未寫勝負，由小飛馬相救收結"
+   }
+  ],
+  "absence": {
+   "商貿租居": "不適用",
+   "中西並處": "不適用",
+   "一二·三事件": "不適用",
+   "一九九九年回歸": "不適用",
+   "賭權開放": "不適用",
+   "世遺列入": "不適用"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M03": {
+  "m": "M03",
+  "w": "W24",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 2,
+    "period": "當下",
+    "summary": "當下主線：青洲山原住民在血桐樹爺爺保護下避過颱風洪水（跨2–29）",
+    "witness": "細保、肥嘟嘟、迪加和力斯、血桐樹爺爺（非人）、青洲山居民",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 11,
+    "period": "長時段",
+    "summary": "血桐樹爺爺見證青洲山兩百多年風雨，為老居民",
+    "witness": "血桐樹爺爺（非人）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E03",
+    "seg": 15,
+    "period": "長時段",
+    "summary": "血桐樹爺爺兩百多歲經驗豐富（指回E02）",
+    "witness": "血桐樹爺爺（非人）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 15,
+    "speaker": "人物 血桐樹爺爺",
+    "time": "當下（即將）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 19,
+    "speaker": "人物 血桐樹爺爺",
+    "time": "當下（很快）",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F03",
+    "seg": 21,
+    "speaker": "人物 血桐樹爺爺",
+    "time": "當下（條件式）",
+    "fulfilled": "未應驗"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 11,
+    "from": "當下",
+    "to": "長時段",
+    "link": "追認",
+    "inside": false,
+    "status": "有連結"
+   }
+  ],
+  "translation": [],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年歷史城區列入世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "外露",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 3,
+   "present_ref_count": 0,
+   "pretext_count": 0
+  }
+ },
+ "M04": {
+  "m": "M04",
+  "w": "W04",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "seg_range": "1-6",
+    "period": "當下",
+    "summary": "競選班長得票相同，以登旅遊塔、南灣湖賽龍舟、東望洋跑道賽車三回合定勝負；小白兔推讓，小烏龜當選班長",
+    "witness": "小白兔、小烏龜、小松鼠、小鴨子、樹熊老師、老山羊裁判、小松鼠媽媽",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 2,
+    "period": "當下",
+    "summary": "每年大除夕有登旅遊塔比賽，由地面跑上頂層",
+    "witness": "無",
+    "narrator": "人物 小白兔（心想）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E03",
+    "seg": 2,
+    "period": "域外",
+    "summary": "小白兔的祖先因比賽途中休息而輸掉比賽",
+    "witness": "無",
+    "narrator": "敘述者（人物回想）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E04",
+    "seg": 2,
+    "period": "域外",
+    "summary": "體育精神源自兩千多年前的古希臘奧林匹克",
+    "witness": "無",
+    "narrator": "人物 老山羊裁判",
+    "evidential": "無",
+    "carrier": "口傳 裁判→參賽者",
+    "function": "提及",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 3,
+    "speaker": "人物 小白兔（心想）",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 4,
+    "speaker": "人物 小松鼠的媽媽",
+    "period": "當下",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F03",
+    "seg": 5,
+    "speaker": "敘述者（聚焦小白兔）",
+    "period": "當下",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 2,
+    "event": "祖先因途中休息而輸掉比賽（域外）"
+   }
+  ],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 1,
+    "source": "伊索寓言〈龜兔賽跑〉",
+    "change": "人物改為同學並增角色；地點改置澳門旅遊塔、南灣湖、東望洋跑道；情節改為競選班長之三回合比賽；結局改為兔子推讓、龜當選班長並成好友"
+   },
+   {
+    "id": "P02",
+    "seg": 4,
+    "source": "伊索寓言〈北風與太陽〉",
+    "change": "二者比試改為賽車途中的障礙與強光；勝負未寫出"
+   }
+  ],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "selective_transcription": false,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 3,
+   "present_ref_count": 0,
+   "pretext_count": 2
+  }
+ },
+ "M05": {
+  "m": "M05",
+  "w": "W21",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "當下",
+    "summary": "當下主線：熙仔與小龍合寫魚行醉龍節調查報告，由爭執到互補，班會獲表揚（跨1–32）",
+    "witness": "熙仔、小龍、老師、根叔、同學們",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 2,
+    "period": "長時段",
+    "summary": "《香山縣志》載四月八日僧家浴佛、里社祭神於廟曰轉龍頭，為舞醉龍來由",
+    "witness": "無",
+    "narrator": "人物 熙仔",
+    "evidential": "在《香山縣志》裡便記載得清清楚楚啦",
+    "carrier": "書面與媒體 方志《香山縣志》",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E03",
+    "seg": 5,
+    "period": "長時段",
+    "summary": "自1981年起舞醉龍更被稱為魚行團結日",
+    "witness": "無",
+    "narrator": "人物 小龍",
+    "evidential": "不信，你聽下我收集的資料",
+    "carrier": "口傳 採訪（小龍—受訪老人家）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E04",
+    "seg": 13,
+    "period": "長時段",
+    "summary": "文獻載浮屠浴佛日諸神廟雕飾木龍、細民醉舞中衢以逐疫（指回E02）",
+    "witness": "無",
+    "narrator": "人物 根叔",
+    "evidential": "你查到",
+    "carrier": "書面與媒體 文獻記載（書名未註）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E05",
+    "seg": 13,
+    "period": "長時段",
+    "summary": "舞醉龍「當年的傳說」首提（詳述見E10）",
+    "witness": "無",
+    "narrator": "人物 根叔",
+    "evidential": "當年的傳說",
+    "carrier": "口傳 根叔向熙仔提問（來源未言）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E06",
+    "seg": 15,
+    "period": "長時段",
+    "summary": "上世紀六十年代有人寫《醉龍曲》描述澳門魚行醉龍節",
+    "witness": "無",
+    "narrator": "人物 根叔",
+    "evidential": "已有人寫了《醉龍曲》，對澳門魚行的醉龍節有所描述",
+    "carrier": "書面與媒體 詩作《醉龍曲》",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E07",
+    "seg": 17,
+    "period": "長時段",
+    "summary": "碩果詩社之《醉龍曲》再提（指回E06）",
+    "witness": "無",
+    "narrator": "人物 根叔",
+    "evidential": "熙仔查到了",
+    "carrier": "書面與媒體 詩作《醉龍曲》",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E08",
+    "seg": 17,
+    "period": "長時段",
+    "summary": "魚行醉龍節的傳說再提，阿龍採訪所問（指回E05）",
+    "witness": "無",
+    "narrator": "人物 根叔",
+    "evidential": "在採訪中亦問到……的傳說",
+    "carrier": "口傳 採訪（阿龍—受訪者）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E09",
+    "seg": 22,
+    "period": "長時段",
+    "summary": "資料載四月八拜菩薩家家做餅搗欒樨（浴佛節舊俗）",
+    "witness": "無",
+    "narrator": "人物 小龍",
+    "evidential": "這段資料；引號",
+    "carrier": "書面與媒體 所查資料（出處未註）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E10",
+    "seg": 24,
+    "period": "長時段",
+    "summary": "舞醉龍來源傳說：和尚殺蛇、醉漁夫撈蛇頭尾蛇變龍、蛇身成樹、香山疫病以葉治病、樹名欒樨（指回E05；口述錄入書面報告之轉寫形式不計轉錄）",
+    "witness": "無",
+    "narrator": "人物 小龍（轉述一位老人家）",
+    "evidential": "我採訪了一位老人家，說",
+    "carrier": "口傳 採訪（小龍—受訪老人家）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E11",
+    "seg": 31,
+    "period": "長時段",
+    "summary": "魚行行友堅守醉龍節上百年",
+    "witness": "無",
+    "narrator": "人物 小龍",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   }
+  ],
+  "future": [],
+  "present_ref": [],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 2,
+    "from": "當下",
+    "to": "長時段",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J02",
+    "seg": 5,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J03",
+    "seg": 13,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J04",
+    "seg": 15,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J05",
+    "seg": 22,
+    "from": "當下",
+    "to": "長時段",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J06",
+    "seg": 24,
+    "from": "當下",
+    "to": "長時段",
+    "link": "來歷",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J07",
+    "seg": 25,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J08",
+    "seg": 31,
+    "from": "當下",
+    "to": "長時段",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 30,
+    "event": "魚行行友之團結（E03）"
+   },
+   {
+    "id": "R02",
+    "kind": "教化",
+    "seg": 31,
+    "event": "魚行行友上百年堅守醉龍節（E11）"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 2,
+    "event": "魚行醉龍節來由——《香山縣志》記載"
+   },
+   {
+    "id": "R04",
+    "kind": "候選",
+    "seg": 5,
+    "event": "一九八一年魚行團結日之稱"
+   },
+   {
+    "id": "R05",
+    "kind": "候選",
+    "seg": 13,
+    "event": "魚行醉龍節舊俗之文獻記載"
+   },
+   {
+    "id": "R06",
+    "kind": "候選",
+    "seg": 15,
+    "event": "碩果詩社《醉龍曲》（六十年代）"
+   },
+   {
+    "id": "R07",
+    "kind": "候選",
+    "seg": 24,
+    "event": "魚行醉龍節來源傳說；欒樨樹得名"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年歷史城區列入世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "平整",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 0,
+   "present_ref_count": 0,
+   "pretext_count": 0
+  }
+ },
+ "M06": {
+  "m": "M06",
+  "w": "W19",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 2,
+    "period": "當下",
+    "summary": "「我」放學後赴公園被佔位，獨自到奶奶的店買蘿蔔、數蘿蔔、看行人，回小路餵蝸牛，發現蝸牛減少，天黑回家",
+    "witness": "我、小夥伴們、小胖、奶奶",
+    "narrator": "敘述者（第一人稱 我）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 14,
+    "speaker": "敘述者 我",
+    "time": "下次（未明）",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F02",
+    "seg": 15,
+    "speaker": "敘述者 我",
+    "time": "每天／未明",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 6,
+    "source": "聖修伯里《小王子》",
+    "change": "人物改為澳門放學兒童之自稱「澳門小王子」；地點小星球改為公園到家之小路；只借比擬，未續寫情節"
+   }
+  ],
+  "absence": {
+   "商貿租居": "不適用",
+   "中西並處": "不適用",
+   "一二·三事件": "不適用",
+   "一九九九年回歸": "不適用",
+   "賭權開放": "不適用",
+   "世遺列入": "不適用"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M07": {
+  "m": "M07",
+  "w": "W25",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "seg_end": 49,
+    "period": "當下",
+    "summary": "我與靖熙隨老師參觀媽祖閣、乘船遇風暴入夢歷險、醒後老師講三石",
+    "witness": "我、靖熙、老師、同學、導賞員",
+    "narrator": "敘述者（第一人稱我）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 1,
+    "period": "長時段",
+    "summary": "媽祖閣為澳門現存最古老、原建築保存至今最久之廟宇",
+    "witness": "無",
+    "narrator": "人物 導賞員（間接引語）",
+    "evidential": "無",
+    "carrier": "口傳 導賞員與學生",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E03",
+    "seg": 11,
+    "period": "長時段",
+    "summary": "明朝萬曆年商人坐船來澳遇風雨，媽祖顯靈化險為夷（洋船石來歷）",
+    "witness": "無",
+    "narrator": "人物 靖熙",
+    "evidential": "傳說",
+    "carrier": "口傳 同學（源出導賞員，靖熙以手機拍下）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E04",
+    "seg": 29,
+    "period": "長時段",
+    "summary": "媽祖娘娘為石頭命名",
+    "witness": "巨人（非人、夢境）",
+    "narrator": "人物 巨人",
+    "evidential": "無",
+    "carrier": "口傳 巨人與我（夢中）",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E05",
+    "seg": 45,
+    "period": "長時段",
+    "summary": "《澳門紀略》所記蝦蟆石形色與風雨之夕有聲",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "《澳門紀略》說",
+    "carrier": "書面與媒體 方志（老師口述）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E06",
+    "seg": 47,
+    "period": "長時段",
+    "summary": "乾隆三年（一七三八年）林國垣題書海覺石",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "無",
+    "carrier": "口傳 師生；兼儀式與實物 石刻",
+    "function": "情節",
+    "memory": "調入情節"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 13,
+    "speaker": "靖熙",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 36,
+    "speaker": "靖熙",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 37,
+    "speaker": "靖熙",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 40,
+    "speaker": "我（敘述者）",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 1,
+    "from": "當下",
+    "to": "長時段",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J02",
+    "seg": 2,
+    "from": "長時段",
+    "to": "當下",
+    "link": "無",
+    "inside": true,
+    "status": "落空"
+   },
+   {
+    "id": "J03",
+    "seg": 11,
+    "from": "當下",
+    "to": "長時段",
+    "link": "來歷",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J04",
+    "seg": 12,
+    "from": "長時段",
+    "to": "當下",
+    "link": "無",
+    "inside": true,
+    "status": "落空"
+   },
+   {
+    "id": "J05",
+    "seg": 29,
+    "from": "當下",
+    "to": "長時段",
+    "link": "無",
+    "inside": true,
+    "status": "落空"
+   },
+   {
+    "id": "J06",
+    "seg": 30,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J07",
+    "seg": 45,
+    "from": "當下",
+    "to": "長時段",
+    "link": "講述的開啟",
+    "inside": true,
+    "status": "落空"
+   },
+   {
+    "id": "J08",
+    "seg": 46,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J09",
+    "seg": 47,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J10",
+    "seg": 48,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 1,
+    "event": "媽祖閣建築來歷（最古老、三殿）"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 11,
+    "event": "洋船石來歷（明萬曆商人遇風、媽祖顯靈）"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 45,
+    "event": "蝦蟆石（《澳門紀略》所記）"
+   },
+   {
+    "id": "R04",
+    "kind": "候選",
+    "seg": 47,
+    "event": "海覺石題書來歷（乾隆三年林國垣）"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "帶過",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "外露",
+   "void_points": 4,
+   "no_registry": false,
+   "future_count": 4,
+   "present_ref_count": 0,
+   "pretext_count": 0
+  }
+ },
+ "M08": {
+  "m": "M08",
+  "w": "W17",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "長時段",
+    "summary": "故事時地：友誼大橋未建時的漁翁街海堤",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E02",
+    "seg": 3,
+    "period": "長時段",
+    "summary": "泳棚及其周邊：貯水塘、新港澳碼頭、可口可樂模型、果園、木屋區圓台仔",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "澳門人口中的；人們叫那裏做",
+    "carrier": "口傳 泛稱，附於地名",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E03",
+    "seg": 3,
+    "period": "長時段",
+    "summary": "大井經常浸死人之傳說",
+    "witness": "無",
+    "narrator": "敘述者（轉述傳說）",
+    "evidential": "傳說",
+    "carrier": "口傳 泛傳，附於地名",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E04",
+    "seg": 4,
+    "period": "長時段",
+    "summary": "一九八四年泳棚救生員嘉華為救小女孩遇溺身亡",
+    "witness": "嘉芙、周圍好多人、小女孩",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E05",
+    "seg": 4,
+    "period": "長時段",
+    "summary": "嘉芙見兩隻海豚來帶走哥哥",
+    "witness": "嘉芙",
+    "narrator": "敘述者（嘉芙視點）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E06",
+    "seg": 5,
+    "period": "長時段",
+    "summary": "一九八五年夏嘉芙在泳棚售票，看泳客與靈體；泳棚之靈為大獅子",
+    "witness": "嘉芙",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E07",
+    "seg": 8,
+    "period": "長時段",
+    "summary": "家成以一元買票入泳棚，與奕傑在水中打架鬥力",
+    "witness": "嘉芙、家成、奕傑",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E08",
+    "seg": 11,
+    "period": "長時段",
+    "summary": "圓台仔木屋區傍晚生活；嘉芙獨居木屋上層，可望珠海的山",
+    "witness": "嘉芙",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E09",
+    "seg": 12,
+    "period": "長時段",
+    "summary": "家成因別的小孩侮辱嘉芙而打架追打",
+    "witness": "嘉芙、家成、那孩子",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E10",
+    "seg": 17,
+    "period": "長時段",
+    "summary": "奕傑邀嘉芙到麗都電影院看《夏日福星》，嘉芙挽其手臂",
+    "witness": "嘉芙、奕傑",
+    "narrator": "敘述者；人物 奕傑",
+    "evidential": "阿強他們說很好看",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E11",
+    "seg": 24,
+    "period": "長時段",
+    "summary": "暑假奕傑幾乎每天到泳棚游泳",
+    "witness": "奕傑、嘉芙",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E12",
+    "seg": 26,
+    "period": "長時段",
+    "summary": "鄰居之狗阿旺財在大井浸死，其靈魂來買票",
+    "witness": "嘉芙",
+    "narrator": "敘述者（嘉芙視點）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E13",
+    "seg": 26,
+    "period": "長時段",
+    "summary": "家成在海堤吻嘉芙；嘉芙告以看到靈魂之事並言終有一天要離開",
+    "witness": "嘉芙、家成",
+    "narrator": "敘述者；人物 嘉芙",
+    "evidential": "無",
+    "carrier": "口傳 鄰居姐弟相稱",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E14",
+    "seg": 37,
+    "period": "長時段",
+    "summary": "一九八五年十一月市政廳在東望洋賽道搭建防撞欄，格蘭披治大賽車將開，泳棚暫休",
+    "witness": "嘉芙",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E15",
+    "seg": 41,
+    "period": "長時段",
+    "summary": "馬來西亞華人車手大勇到泳棚拍照游泳，與嘉芙、奕傑相識",
+    "witness": "嘉芙、大勇、奕傑",
+    "narrator": "敘述者；人物 大勇",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E16",
+    "seg": 46,
+    "period": "域外",
+    "summary": "大勇小時候的家似泳棚，媽媽亦喜憑窗遠望",
+    "witness": "大勇、大勇的媽媽",
+    "narrator": "人物 大勇",
+    "evidential": "我記得",
+    "carrier": "口傳 初識",
+    "function": "僅被提及",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E17",
+    "seg": 54,
+    "period": "域外",
+    "summary": "大勇小時候所住貧民區已被清拆",
+    "witness": "大勇",
+    "narrator": "人物 大勇（間接引語）",
+    "evidential": "他說",
+    "carrier": "口傳",
+    "function": "情節",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E18",
+    "seg": 54,
+    "period": "長時段",
+    "summary": "嘉芙、奕傑帶大勇到圓台仔木屋區拍照；家成被母親抓回做家課",
+    "witness": "嘉芙、奕傑、大勇、家成、家成的母親",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E19",
+    "seg": 58,
+    "period": "長時段",
+    "summary": "奕傑家境：嫲嫲駝背、妹妹穿膠花、父母工廠加班",
+    "witness": "奕傑",
+    "narrator": "敘述者（奕傑視點）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E20",
+    "seg": 61,
+    "period": "長時段",
+    "summary": "嘉芙告訴奕傑首次見到人（大勇）之靈魂",
+    "witness": "嘉芙",
+    "narrator": "人物 嘉芙",
+    "evidential": "無",
+    "carrier": "口傳 鄰居同齡",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E21",
+    "seg": 63,
+    "period": "長時段",
+    "summary": "嘉芙在小士多買汽水，中得扭計骰蓋掩",
+    "witness": "嘉芙、奕傑",
+    "narrator": "敘述者；人物 嘉芙",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E22",
+    "seg": 64,
+    "period": "長時段",
+    "summary": "比賽日三人在泳棚屋頂觀賽；奕傑求婚，家成爭之",
+    "witness": "嘉芙、奕傑、家成",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E23",
+    "seg": 65,
+    "period": "長時段",
+    "summary": "格蘭披治電單車大賽：大勇領先，末圈於漁翁彎後失控撞防撞欄，賽會紅旗",
+    "witness": "嘉芙、奕傑、家成、賽會",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E24",
+    "seg": 68,
+    "period": "長時段",
+    "summary": "嘉芙見大勇之靈騎紅馬飛向南方，言大勇死了、靈魂飛回馬來西亞；救護車載走大勇",
+    "witness": "嘉芙、奕傑、家成",
+    "narrator": "敘述者；人物 嘉芙",
+    "evidential": "無",
+    "carrier": "口傳",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E25",
+    "seg": 72,
+    "period": "長時段",
+    "summary": "嘉芙再見不到靈體，泳棚之靈獅子飛上天空走了",
+    "witness": "嘉芙",
+    "narrator": "人物 嘉芙；敘述者",
+    "evidential": "無",
+    "carrier": "口傳",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E26",
+    "seg": 77,
+    "period": "當下",
+    "summary": "家成已成家立室，大兒子十三歲，仍懷念海邊鹹風與堤岸",
+    "witness": "家成",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E27",
+    "seg": 77,
+    "period": "長時段",
+    "summary": "家成曾見嘉華死後坐海豚出現於海上，從未告訴嘉芙",
+    "witness": "家成",
+    "narrator": "敘述者（轉述家成記憶）",
+    "evidential": "他還很記得",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 9,
+    "speaker": "人物 家成",
+    "time": "未明",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F02",
+    "seg": 33,
+    "speaker": "人物 嘉芙",
+    "time": "未明",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F03",
+    "seg": 36,
+    "speaker": "人物 嘉芙",
+    "time": "未明",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F04",
+    "seg": 55,
+    "speaker": "人物 大勇",
+    "time": "週六比賽日",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 55,
+    "speaker": "人物 大勇",
+    "time": "比賽之後",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F06",
+    "seg": 64,
+    "speaker": "人物 奕傑",
+    "time": "將來",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F07",
+    "seg": 64,
+    "speaker": "人物 家成",
+    "time": "未明",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F08",
+    "seg": 66,
+    "speaker": "敘述者",
+    "time": "末圈",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F09",
+    "seg": 69,
+    "speaker": "人物 嘉芙",
+    "time": "當時",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 1,
+    "object": "漁翁街海堤（友誼大橋建成前）",
+    "status": "已拆改"
+   },
+   {
+    "id": "D02",
+    "seg": 74,
+    "object": "泳棚",
+    "status": "已消失（象徵層）"
+   }
+  ],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 1,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": false,
+    "status": "有連結"
+   },
+   {
+    "id": "J02",
+    "seg": 76,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認＋過渡",
+    "inside": false,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 3,
+    "event": "泳棚之建置；對照本待取"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 37,
+    "event": "格蘭披治大賽車（一九八五年，東望洋賽道）；對照本待取"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 3,
+    "event": "大井浸死人之傳說；對照本待取"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "暗指",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-時序",
+   "賭權開放": "缺席-時序",
+   "世遺列入": "缺席-時序"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "外露",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M09": {
+  "m": "M09",
+  "w": "W13",
+  "periods": [
+   "當下",
+   "長時段"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "當下",
+    "summary": "暑假，快快與慢慢同赴路環荔枝碗訪造船公會伯伯作專題研習，往黑沙公園吃燒雞翼，開學後獲老師表揚",
+    "witness": "快快、慢慢、伯伯、老師",
+    "narrator": "敘述者（第三人稱）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 16,
+    "period": "長時段",
+    "summary": "伯伯之父開設造船廠",
+    "witness": "伯伯",
+    "narrator": "人物 伯伯",
+    "evidential": "無",
+    "carrier": "口傳 受訪長者→採訪學生",
+    "function": "情節",
+    "memory": "轉錄在場 ¶14、¶17、¶19"
+   },
+   {
+    "id": "E03",
+    "seg": 16,
+    "period": "長時段",
+    "summary": "伯伯生於船廠、長於廠中",
+    "witness": "伯伯",
+    "narrator": "人物 伯伯",
+    "evidential": "無",
+    "carrier": "口傳 受訪長者→採訪學生",
+    "function": "情節",
+    "memory": "轉錄在場 ¶17、¶19"
+   },
+   {
+    "id": "E04",
+    "seg": 16,
+    "period": "長時段",
+    "summary": "伯伯十三歲輟學，三年學徒",
+    "witness": "伯伯",
+    "narrator": "人物 伯伯",
+    "evidential": "無",
+    "carrier": "口傳 受訪長者→採訪學生",
+    "function": "情節",
+    "memory": "轉錄在場 ¶17、¶19"
+   },
+   {
+    "id": "E05",
+    "seg": 11,
+    "period": "長時段",
+    "summary": "舊日船廠經營情況（伯伯詳述，文本略其內容）",
+    "witness": "伯伯",
+    "narrator": "人物 伯伯",
+    "evidential": "無",
+    "carrier": "口傳 受訪長者→採訪學生",
+    "function": "情節",
+    "memory": "轉錄在場 ¶14、¶18、¶19"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 3,
+    "speaker": "敘述者（轉述快快所慮）",
+    "period": "當下（暑假）",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 4,
+    "speaker": "人物 快快",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 8,
+    "speaker": "人物 快快",
+    "period": "當下（當日）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 10,
+    "speaker": "人物 快快",
+    "period": "當下（今天）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 17,
+    "speaker": "人物 快快",
+    "period": "當下（往後）",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 16,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J02",
+    "seg": 17,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 19,
+    "event": "快快、慢慢過去做研習之習性（人物自身往事）"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 16,
+    "event": "荔枝碗船廠之舊日經營與造船學徒制"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-時序",
+   "二〇〇二年賭權開放": "缺席-時序",
+   "二〇〇五年世遺列入": "缺席-時序"
+  },
+  "file": {
+   "transcription": true,
+   "retell": 0,
+   "suture": "平整",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M10": {
+  "m": "M10",
+  "w": "W16",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 2,
+    "seg_range": "2-245",
+    "period": "當下",
+    "summary": "星期六至星期一：我任學生長，智財攜犬入學，校監賣地搬校我拒簽，上山探勝，密室被困，靈修室穿越得何賢指點，家長會眾反對搬校，智財留犬返港，王大富不買地並資助維修",
+    "witness": "我（李松德）、笑怡、智財、哈利、溫主任、博文牧師、校監張福海、韓小姐、郭副校長、大鈍老師、風塵、媽媽、王大富",
+    "narrator": "敘述者（我）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 25,
+    "period": "長時段",
+    "summary": "學校舊有學生長之制，多年不用，今恢復",
+    "witness": "無",
+    "narrator": "人物 溫主任",
+    "evidential": "無",
+    "carrier": "口傳 師生",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E03",
+    "seg": 38,
+    "period": "域外",
+    "summary": "智財曾在英國小學修讀，現為香港拔萃男書院小六生",
+    "witness": "無",
+    "narrator": "人物 智財的隨從",
+    "evidential": "無",
+    "carrier": "口傳 隨從→校方",
+    "function": "提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E04",
+    "seg": 52,
+    "period": "長時段",
+    "summary": "大鈍童年曾在此校唸小學；博士導師為博文牧師",
+    "witness": "大鈍老師",
+    "narrator": "人物 大鈍老師",
+    "evidential": "無",
+    "carrier": "口傳 師生",
+    "function": "提及",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E05",
+    "seg": 70,
+    "period": "域外",
+    "summary": "莊周夢蝶",
+    "witness": "無",
+    "narrator": "人物 風塵",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E06",
+    "seg": 73,
+    "period": "長時段",
+    "summary": "吳公儀與陳克夫在新花園比武（首提；大鈍公司製成其虛擬空間）",
+    "witness": "無",
+    "narrator": "人物 大鈍老師",
+    "evidential": "無",
+    "carrier": "書面與媒體 虛擬空間；口傳 師生",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E07",
+    "seg": 91,
+    "period": "長時段",
+    "summary": "校監之爺爺百多年前買地興建愛德小學",
+    "witness": "無",
+    "narrator": "敘述者（我）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E08",
+    "seg": 122,
+    "period": "長時段",
+    "summary": "商人節紀念亭建造耗葡幣二萬多元，碑文載捐建者名（智財爺爺、何賢）",
+    "witness": "無",
+    "narrator": "人物 智財（讀碑文）",
+    "evidential": "碑文",
+    "carrier": "書面與媒體 碑文；儀式與實物 紀念亭",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E09",
+    "seg": 122,
+    "period": "長時段",
+    "summary": "智財爺爺童年在愛德小學唸書，年輕時在澳門工作",
+    "witness": "無",
+    "narrator": "人物 智財",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E10",
+    "seg": 123,
+    "period": "長時段",
+    "summary": "何賢外號澳門王，澳督聽其言；調停葡日鬥爭、中葡衝突等四次危機",
+    "witness": "無",
+    "narrator": "人物 風塵",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E11",
+    "seg": 127,
+    "period": "長時段",
+    "summary": "東望洋炮台始建於一六二二年",
+    "witness": "無",
+    "narrator": "人物 我",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E12",
+    "seg": 128,
+    "period": "長時段",
+    "summary": "東望洋燈塔建於一八六五年前，中國海岸第一座燈塔",
+    "witness": "無",
+    "narrator": "人物 我",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E13",
+    "seg": 129,
+    "period": "長時段",
+    "summary": "聖母雪地殿教堂約建於一六二二年",
+    "witness": "無",
+    "narrator": "人物 我",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E14",
+    "seg": 131,
+    "seg_range": "129,131,133",
+    "period": "長時段",
+    "summary": "一六二二年荷蘭入侵，耶穌會意大利神父在大炮台發炮，葡軍與平民山下大敗荷軍",
+    "witness": "無",
+    "narrator": "人物 我",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E15",
+    "seg": 131,
+    "period": "長時段",
+    "summary": "傳說教堂之聖母保佑葡人戰勝",
+    "witness": "無",
+    "narrator": "人物 我",
+    "evidential": "傳說",
+    "carrier": "口傳 同學",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E16",
+    "seg": 153,
+    "period": "長時段",
+    "summary": "教堂地下密室原為張家所建避難所，可通外逃生，內有前人靈柩",
+    "witness": "無",
+    "narrator": "人物 我（轉述博文牧師）",
+    "evidential": "博文牧師告訴我",
+    "carrier": "口傳 師生",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E17",
+    "seg": 183,
+    "seg_range": "183-184,188",
+    "period": "長時段",
+    "summary": "穿越至一九五四年新花園吳陳比武現場，兩回合後總裁判判不勝不負不和",
+    "witness": "我、智財、笑怡、哈利（穿越）",
+    "narrator": "敘述者（我）；人物 我",
+    "evidential": "無",
+    "carrier": "無來源（穿越親見）",
+    "function": "情節",
+    "memory": "穿越所見"
+   },
+   {
+    "id": "E18",
+    "seg": 186,
+    "period": "長時段",
+    "summary": "比武之由：吳陳本不相識，徒弟隔海爭論，二人簽生死狀",
+    "witness": "無",
+    "narrator": "人物 我",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E19",
+    "seg": 187,
+    "period": "長時段",
+    "summary": "總督在場，總督夫人為比武剪綵",
+    "witness": "我、智財、笑怡（穿越）",
+    "narrator": "敘述者（我）",
+    "evidential": "無",
+    "carrier": "無來源（穿越親見）",
+    "function": "提及",
+    "memory": "穿越所見"
+   },
+   {
+    "id": "E20",
+    "seg": 190,
+    "period": "長時段",
+    "summary": "總裁判為何賢，比武由其安排為香港石硤尾大火籌款",
+    "witness": "無",
+    "narrator": "人物 我",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E21",
+    "seg": 190,
+    "period": "域外",
+    "summary": "香港石硤尾大火",
+    "witness": "無",
+    "narrator": "人物 我",
+    "evidential": "無",
+    "carrier": "口傳 同學",
+    "function": "提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E22",
+    "seg": 192,
+    "period": "長時段",
+    "summary": "比武籌得巨款，吳陳成慈善拳王化敵為友，轟動港澳，促成武俠小說熱潮",
+    "witness": "無",
+    "narrator": "人物 我（轉述博文牧師）",
+    "evidential": "博文牧師說",
+    "carrier": "口傳 師生",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E23",
+    "seg": 195,
+    "period": "長時段",
+    "summary": "何賢自述為孔教中學校董會主席兼校長，重教育甚於錢",
+    "witness": "何賢（穿越內過去人物向穿越者講述）",
+    "narrator": "人物 何賢",
+    "evidential": "無",
+    "carrier": "口傳 長者→兒童（穿越者）",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E24",
+    "seg": 210,
+    "period": "長時段",
+    "summary": "大鈍來歷：幾十年前車禍傷腦，余校長收留教導，後獲圖靈獎，母改其名為大鈍",
+    "witness": "大鈍老師",
+    "narrator": "人物 大鈍老師",
+    "evidential": "無",
+    "carrier": "口傳 老師→家長會眾",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E25",
+    "seg": 229,
+    "period": "長時段",
+    "summary": "靈柩室葬有王家與張家之祖先（文件名單）",
+    "witness": "無",
+    "narrator": "人物 智財",
+    "evidential": "文件上列出的靈柩室先人名單",
+    "carrier": "書面與媒體 文件名單",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E26",
+    "seg": 242,
+    "period": "長時段",
+    "summary": "王家與張家五代世交",
+    "witness": "無",
+    "narrator": "人物 王大富",
+    "evidential": "無",
+    "carrier": "口傳 成人→兒童",
+    "function": "情節",
+    "memory": "調入情節"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 13,
+    "speaker": "人物 笑怡",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 15,
+    "speaker": "人物 笑怡（轉述百曉生）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 29,
+    "speaker": "人物 博文牧師（我轉述）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 75,
+    "speaker": "人物 大鈍老師",
+    "period": "當下",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F05",
+    "seg": 78,
+    "speaker": "人物 大鈍老師",
+    "period": "當下",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F06",
+    "seg": 88,
+    "speaker": "人物 校監",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F07",
+    "seg": 96,
+    "speaker": "人物 校監",
+    "period": "當下→明年",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F08",
+    "seg": 109,
+    "speaker": "人物 智財",
+    "period": "當下",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F09",
+    "seg": 124,
+    "speaker": "人物 我（心想）",
+    "period": "當下",
+    "fulfilled": "應驗（部分）"
+   },
+   {
+    "id": "F10",
+    "seg": 142,
+    "speaker": "人物 媽媽（轉述韓小姐）",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F11",
+    "seg": 143,
+    "speaker": "人物 我（轉述博文牧師）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F12",
+    "seg": 179,
+    "speaker": "人物 笑怡",
+    "period": "當下",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F13",
+    "seg": 197,
+    "speaker": "人物 何賢（穿越內）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F14",
+    "seg": 214,
+    "speaker": "人物 笑怡",
+    "period": "當下",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F15",
+    "seg": 233,
+    "speaker": "人物 智財",
+    "period": "當下",
+    "fulfilled": "應驗（哈利部分）"
+   },
+   {
+    "id": "F16",
+    "seg": 242,
+    "speaker": "人物 王大富",
+    "period": "當下",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F17",
+    "seg": 244,
+    "speaker": "人物 智財（王大富轉述）",
+    "period": "當下",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 88,
+    "referent": "東望洋山上愛德小學校園",
+    "state": "行將消失（賣地搬校計劃，情節末撤回）"
+   },
+   {
+    "id": "D02",
+    "seg": 25,
+    "referent": "學生長之制",
+    "state": "已消失（多年不用，情節中恢復）"
+   }
+  ],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 25,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J02",
+    "seg": 25,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認＋過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J03",
+    "seg": 52,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J04",
+    "seg": 52,
+    "from": "長時段",
+    "to": "當下",
+    "link": "過渡＋追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J05",
+    "seg": 91,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J06",
+    "seg": 91,
+    "from": "長時段",
+    "to": "當下",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J07",
+    "seg": 122,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J08",
+    "seg": 124,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J09",
+    "seg": 127,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡＋來歷",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J10",
+    "seg": 134,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J11",
+    "seg": 153,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡＋來歷",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J12",
+    "seg": 153,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J13",
+    "seg": 198,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結",
+    "note": "穿越歸返"
+   },
+   {
+    "id": "J14",
+    "seg": 210,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡＋來歷",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J15",
+    "seg": 210,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認＋過渡",
+    "inside": true,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 210,
+    "event": "大鈍童年受余校長收留教導而成才"
+   },
+   {
+    "id": "R02",
+    "kind": "教化",
+    "seg": 229,
+    "event": "靈柩室葬有王家張家祖先"
+   },
+   {
+    "id": "R03",
+    "kind": "教化",
+    "seg": 197,
+    "event": "何賢（穿越內）以自身經歷訓誡護校（邊界候選）"
+   },
+   {
+    "id": "R04",
+    "kind": "候選",
+    "seg": 127,
+    "event": "東望洋炮台始建一六二二年"
+   },
+   {
+    "id": "R05",
+    "kind": "候選",
+    "seg": 128,
+    "event": "東望洋燈塔建於一八六五年前"
+   },
+   {
+    "id": "R06",
+    "kind": "候選",
+    "seg": 129,
+    "event": "聖母雪地殿教堂約建一六二二年"
+   },
+   {
+    "id": "R07",
+    "kind": "候選",
+    "seg": 131,
+    "event": "一六二二年葡荷之戰（得勝花園、大炮台、意大利神父、聖母保佑傳說）"
+   },
+   {
+    "id": "R08",
+    "kind": "候選",
+    "seg": 122,
+    "event": "商人節紀念亭建造與碑文"
+   },
+   {
+    "id": "R09",
+    "kind": "候選",
+    "seg": 123,
+    "event": "何賢調停葡日鬥爭、中葡衝突等四次危機"
+   },
+   {
+    "id": "R10",
+    "kind": "候選",
+    "seg": 184,
+    "event": "一九五四年新花園吳陳比武及其由來後果"
+   },
+   {
+    "id": "R11",
+    "kind": "候選",
+    "seg": 195,
+    "event": "何賢任孔教中學校董會主席兼校長"
+   }
+  ],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 152,
+    "source": "金庸、古龍武俠小說之尋秘笈模式（令狐沖、《九陰真經》、百曉生《兵器譜》）",
+    "change": "百曉生之名移作網路作家（博文牧師）；江湖改為東望洋山學校與教堂密室；尋秘笈改為尋《大智神功》，正邪爭取改為校監與牧師爭取學生長；秘笈實為人，大智即愛"
+   }
+  ],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "在場",
+   "一二·三事件": "暗指",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "selective_transcription": false,
+   "suture": "平整",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 17,
+   "present_ref_count": 2,
+   "pretext_count": 1
+  }
+ },
+ "M11": {
+  "m": "M11",
+  "w": "W15",
+  "periods": [
+   "長時段",
+   "主權時刻",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "當下",
+    "summary": "二零一九年十四歲中學生阿育獨往草堆街孫中山行醫紀念館參觀，跌入枯井；穿越中向孫述當下之十月初五街等；歸返未寫",
+    "witness": "阿育",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 3,
+    "period": "當下",
+    "summary": "草堆街近日新修孫中山行醫紀念館",
+    "witness": "無",
+    "narrator": "敘述者（標聽說）",
+    "evidential": "聽說",
+    "carrier": "口傳 來源未明；紀念館為實物",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E03",
+    "seg": 3,
+    "period": "長時段",
+    "summary": "孫中山為一百多年前之革命者、曾當醫生（阿育所知）",
+    "witness": "無",
+    "narrator": "人物 阿育（自由間接思想）",
+    "evidential": "無",
+    "carrier": "書面與媒體 歷史書、紀念館簡介",
+    "function": "情節",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E04",
+    "seg": 9,
+    "period": "長時段",
+    "summary": "阿育穿越至一八九三年中西藥局：有水之井、木桶、清朝裝束之人",
+    "witness": "阿育〔穿越〕、孫逸仙、幾個清朝裝束的人",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E05",
+    "seg": 14,
+    "period": "長時段",
+    "summary": "孫逸仙自述此處為中西藥局，己為藥局西醫",
+    "witness": "孫逸仙",
+    "narrator": "人物 孫逸仙",
+    "evidential": "無",
+    "carrier": "口傳 藥局主人與少年（後師徒）",
+    "function": "情節",
+    "memory": "轉錄在場 第3、20、110段"
+   },
+   {
+    "id": "E06",
+    "seg": 17,
+    "period": "長時段",
+    "summary": "故事時間光緒十年／一八九三年",
+    "witness": "孫逸仙",
+    "narrator": "人物 孫逸仙",
+    "evidential": "無",
+    "carrier": "口傳 孫→阿育",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E07",
+    "seg": 20,
+    "period": "長時段",
+    "summary": "孫逸仙以後以孫中山聞名（阿育引歷史書與紀念館簡介）",
+    "witness": "無",
+    "narrator": "人物 阿育〔穿越〕",
+    "evidential": "我們的歷史書這樣說的，紀念館的簡介也是這樣寫的",
+    "carrier": "書面與媒體 歷史書、紀念館簡介",
+    "function": "情節",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E08",
+    "seg": 22,
+    "period": "域外",
+    "summary": "孫逸仙籍貫香山縣翠亨村",
+    "witness": "孫逸仙",
+    "narrator": "人物 阿育〔穿越〕；孫逸仙確認",
+    "evidential": "剛才參觀時看過介紹",
+    "carrier": "書面與媒體 紀念館介紹；口傳",
+    "function": "情節",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E09",
+    "seg": 25,
+    "period": "長時段",
+    "summary": "孫從香港學醫回來、在澳門街登廣告",
+    "witness": "孫逸仙",
+    "narrator": "人物 孫逸仙",
+    "evidential": "澳門街都知道；紀念館這樣介紹的",
+    "carrier": "口傳 孫→阿育；書面與媒體 廣告、紀念館介紹",
+    "function": "情節",
+    "memory": "轉錄在場 第24段"
+   },
+   {
+    "id": "E10",
+    "seg": 27,
+    "period": "長時段",
+    "summary": "孫在澳門創業用字號逸仙、日新，學名孫文",
+    "witness": "孫逸仙",
+    "narrator": "人物 孫逸仙（間接思想）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "轉錄在場 第110段"
+   },
+   {
+    "id": "E11",
+    "seg": 35,
+    "period": "長時段",
+    "summary": "阿育為學徒住藥局閣樓，裹頭隱短髮，配藥理賬隨診",
+    "witness": "阿育〔穿越〕、孫逸仙",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E12",
+    "seg": 37,
+    "period": "長時段",
+    "summary": "一八九三年草堆街街景：青石板路、攤檔、涼茶春和堂慈潤居斑莎",
+    "witness": "阿育〔穿越〕、攤主人",
+    "narrator": "敘述者；人物 攤主人",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E13",
+    "seg": 40,
+    "period": "長時段",
+    "summary": "一八九三年聚龍舊社土地公神位；阿育拜求回現代；煲仔飯攤位不存",
+    "witness": "阿育〔穿越〕",
+    "narrator": "敘述者",
+    "evidential": "麻石上書聚龍社稷之神",
+    "carrier": "儀式與實物 神位、石刻、香火",
+    "function": "情節",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E14",
+    "seg": 42,
+    "period": "長時段",
+    "summary": "一八九三年人力車穿梭；康公廟與十月初五街臨海；水手商客上岸；燭光夜街",
+    "witness": "阿育〔穿越〕",
+    "narrator": "敘述者（阿育視點）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E15",
+    "seg": 43,
+    "period": "長時段",
+    "summary": "清末以後填海造出十六浦、外港碼頭、栢港停車場一帶土地",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E16",
+    "seg": 47,
+    "period": "長時段",
+    "summary": "鄰里崇敬孫醫生；孫對窮苦病人分文不取",
+    "witness": "鄰里街坊、覆診患者（未名）",
+    "narrator": "敘述者（標阿育聽說）",
+    "evidential": "阿育聽說",
+    "carrier": "口傳 鄰里→阿育",
+    "function": "僅被提及",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E17",
+    "seg": 48,
+    "period": "長時段",
+    "summary": "孫兼鏡湖醫院首席西醫、仁慈堂孫醫館接種牛痘；疫苗自香港或英國進口",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E18",
+    "seg": 51,
+    "period": "長時段",
+    "summary": "夜赴鏡湖醫院急症，診為急性膽囊炎，孫決即行手術",
+    "witness": "阿育〔穿越〕、孫逸仙、值理、中醫、病人及家人",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E19",
+    "seg": 53,
+    "period": "長時段",
+    "summary": "一八九三年鏡湖醫院為中式大廟宇，毗鄰包公廟",
+    "witness": "阿育〔穿越〕",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E20",
+    "seg": 65,
+    "period": "長時段",
+    "summary": "阿育四更天經柿山腳返草堆街取器具，見大三巴牌坊，再拜土地公",
+    "witness": "阿育〔穿越〕",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E21",
+    "seg": 65,
+    "period": "長時段",
+    "summary": "大三巴大火後只餘牌坊",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E22",
+    "seg": 65,
+    "period": "主權時刻",
+    "summary": "大三巴牌坊將聳立至一九九九年、二〇一九年",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E23",
+    "seg": 67,
+    "period": "長時段",
+    "summary": "鏡湖醫院膽囊切除手術：歌羅芳麻醉、四小時切除、展示膽石",
+    "witness": "阿育〔穿越〕、孫逸仙、病人、家屬",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E24",
+    "seg": 72,
+    "period": "域外",
+    "summary": "英女王維多利亞連生兩胎用歌羅芳止痛",
+    "witness": "無",
+    "narrator": "人物 孫逸仙",
+    "evidential": "當年",
+    "carrier": "口傳 師徒",
+    "function": "僅被提及",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E25",
+    "seg": 82,
+    "period": "長時段",
+    "summary": "孫在濠江聲名大噪，生意紅火",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E26",
+    "seg": 84,
+    "period": "長時段",
+    "summary": "葡籍醫生以無葡國執照為藉口排擠誹謗孫",
+    "witness": "孫逸仙",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E27",
+    "seg": 85,
+    "period": "長時段",
+    "summary": "夜為葡人難產婦女以產鉗助產，母子平安",
+    "witness": "阿育〔穿越〕、孫逸仙、葡國婦女一家",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "穿越所見〔穿越〕"
+   },
+   {
+    "id": "E28",
+    "seg": 87,
+    "period": "域外",
+    "summary": "一八五九年德國王子出生時以產鉗救下",
+    "witness": "無",
+    "narrator": "人物（說話者未標）",
+    "evidential": "無",
+    "carrier": "口傳",
+    "function": "僅被提及",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E29",
+    "seg": 96,
+    "period": "長時段",
+    "summary": "澳門原為香山縣管轄之村落，一八九三年現為葡萄牙殖民地",
+    "witness": "孫逸仙（殖民地現狀）",
+    "narrator": "人物 孫逸仙",
+    "evidential": "無",
+    "carrier": "口傳 師徒（兄弟相稱）",
+    "function": "僅被提及",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E30",
+    "seg": 101,
+    "period": "主權時刻",
+    "summary": "澳門一九九九年回歸中國（中華人民共和國）；孫答但願如此",
+    "witness": "無",
+    "narrator": "人物 阿育〔穿越〕",
+    "evidential": "無",
+    "carrier": "口傳 阿育→孫逸仙",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E31",
+    "seg": 107,
+    "period": "長時段",
+    "summary": "夢中土地公告知中西藥局底樓水井為無底洞，重新跳入可回二零一九年",
+    "witness": "阿育〔穿越、夢境〕、土地公〔非人〕",
+    "narrator": "人物 土地公",
+    "evidential": "告訴他",
+    "carrier": "口傳 神與凡人（夢中）",
+    "function": "情節",
+    "memory": "穿越所見〔穿越、夢境、非人講述〕"
+   },
+   {
+    "id": "E32",
+    "seg": 110,
+    "period": "當下",
+    "summary": "很多很多年之後人們在草堆街紀念館讀到孫文介紹文字",
+    "witness": "無",
+    "narrator": "敘述者（引紀念館介紹）",
+    "evidential": "看到這樣一行介紹",
+    "carrier": "書面與媒體 紀念館介紹",
+    "function": "僅被提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E33",
+    "seg": 110,
+    "period": "長時段",
+    "summary": "孫文早年行醫、從事反清革命、化名中山樵、以孫中山聞名",
+    "witness": "無",
+    "narrator": "敘述者（引紀念館介紹）",
+    "evidential": "看到這樣一行介紹",
+    "carrier": "書面與媒體 紀念館介紹",
+    "function": "僅被提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E34",
+    "seg": 110,
+    "period": "域外",
+    "summary": "香山縣改名中山以紀念孫中山",
+    "witness": "無",
+    "narrator": "敘述者（引紀念館介紹）",
+    "evidential": "看到這樣一行介紹",
+    "carrier": "書面與媒體 紀念館介紹",
+    "function": "僅被提及",
+    "memory": "不施（域外）"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 1,
+    "speaker": "人物 爸爸（間接）",
+    "time": "日後",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F02",
+    "seg": 20,
+    "speaker": "人物 阿育〔穿越〕",
+    "time": "一八九三年以後",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 40,
+    "speaker": "敘述者（轉述阿育）",
+    "time": "未明",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F04",
+    "seg": 65,
+    "speaker": "敘述者",
+    "time": "一九九九年、二〇一九年",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F05",
+    "seg": 66,
+    "speaker": "敘述者（轉述阿育）",
+    "time": "翌晨",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F06",
+    "seg": 81,
+    "speaker": "人物 孫逸仙",
+    "time": "一週後",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F07",
+    "seg": 94,
+    "speaker": "人物 孫逸仙",
+    "time": "長遠／不久",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F08",
+    "seg": 101,
+    "speaker": "人物 阿育〔穿越〕；孫逸仙",
+    "time": "一九九九年",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F09",
+    "seg": 104,
+    "speaker": "人物 孫逸仙",
+    "time": "未明",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F10",
+    "seg": 104,
+    "speaker": "人物 孫逸仙",
+    "time": "以後",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F11",
+    "seg": 107,
+    "speaker": "人物 土地公（夢中）",
+    "time": "二零一九年",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 6,
+    "object": "中西藥局底樓水井",
+    "status": "已拆改（枯井遺存）"
+   },
+   {
+    "id": "D02",
+    "seg": 9,
+    "object": "井邊盛水之木桶",
+    "status": "已消失"
+   },
+   {
+    "id": "D03",
+    "seg": 37,
+    "object": "草堆街青石板路面",
+    "status": "已拆改（水泥路）"
+   },
+   {
+    "id": "D04",
+    "seg": 37,
+    "object": "涼茶品牌春和堂、慈潤居",
+    "status": "已消失"
+   },
+   {
+    "id": "D05",
+    "seg": 40,
+    "object": "聚龍舊社土地公神位周圍空間",
+    "status": "已拆改"
+   },
+   {
+    "id": "D06",
+    "seg": 43,
+    "object": "康公廟、十月初五街前海岸",
+    "status": "已拆改（填海）"
+   },
+   {
+    "id": "D07",
+    "seg": 43,
+    "object": "十月初五街燭光夜景",
+    "status": "已消失"
+   },
+   {
+    "id": "D08",
+    "seg": 53,
+    "object": "鏡湖醫院之中式大廟宇",
+    "status": "已拆改"
+   }
+  ],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 43,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認＋來歷",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J02",
+    "seg": 65,
+    "from": "長時段",
+    "to": "主權時刻",
+    "link": "過渡＋追認",
+    "inside": false,
+    "status": "有連結"
+   },
+   {
+    "id": "J03",
+    "seg": 101,
+    "from": "長時段",
+    "to": "主權時刻",
+    "link": "追認＋過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J04",
+    "seg": 110,
+    "from": "長時段",
+    "to": "當下",
+    "link": "過渡＋來歷",
+    "inside": false,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 96,
+    "event": "華夏昔盛今衰；澳門由香山縣村落成葡萄牙殖民地（訓誡者 孫逸仙）"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 3,
+    "event": "中西藥局舊址（孫中山行醫處）之來歷與紀念館"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 14,
+    "event": "孫中山一八九三年在澳門中西藥局行醫"
+   },
+   {
+    "id": "R04",
+    "kind": "候選",
+    "seg": 25,
+    "event": "孫中山從香港學醫回澳、登廣告"
+   },
+   {
+    "id": "R05",
+    "kind": "候選",
+    "seg": 40,
+    "event": "聚龍舊社土地公神位"
+   },
+   {
+    "id": "R06",
+    "kind": "候選",
+    "seg": 43,
+    "event": "康公廟、十月初五街臨海；十六浦、外港一帶填海"
+   },
+   {
+    "id": "R07",
+    "kind": "候選",
+    "seg": 48,
+    "event": "孫中山任鏡湖醫院西醫、仁慈堂孫醫館接種牛痘"
+   },
+   {
+    "id": "R08",
+    "kind": "候選",
+    "seg": 53,
+    "event": "鏡湖醫院早期為中式大廟宇、毗鄰包公廟"
+   },
+   {
+    "id": "R09",
+    "kind": "候選",
+    "seg": 65,
+    "event": "大三巴大火後存牌坊"
+   },
+   {
+    "id": "R10",
+    "kind": "候選",
+    "seg": 84,
+    "event": "葡籍醫生以執照為由排擠孫逸仙"
+   },
+   {
+    "id": "R11",
+    "kind": "候選",
+    "seg": 110,
+    "event": "孫中山諸名與中山縣之得名"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "帶過",
+   "中西並處": "在場",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "在場",
+   "賭權開放": "缺席-選擇性",
+   "世遺列入": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": true,
+   "retell": 0,
+   "suture": "外露",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M12": {
+  "m": "M12",
+  "w": "W08",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "當下",
+    "summary": "小黑貓往二龍喉公園尋大白羊不遇，赴紅街市以儲蓄買時間不得，街市關門後回家，父母承諾多陪伴，言大白羊已找回時間",
+    "witness": "小黑貓、爸爸、媽媽、大白羊、姨姨、保安員",
+    "narrator": "敘述者（第三人稱）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 2,
+    "speaker": "人物 小黑貓（間接引語）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 4,
+    "speaker": "敘述者（轉述小黑貓）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 5,
+    "speaker": "人物 小黑貓（心想）",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 12,
+    "speaker": "人物 大白羊",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 15,
+    "speaker": "敘述者（轉述小黑貓）",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F06",
+    "seg": 19,
+    "speaker": "人物 爸爸",
+    "period": "當下（以後）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F07",
+    "seg": 20,
+    "speaker": "人物 媽媽",
+    "period": "當下（以後）",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺列入": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M13": {
+  "m": "M13",
+  "w": "W07",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 7,
+    "period": "當下",
+    "summary": "小王子與玫瑰降落澳門金光大道，遇守護神媽祖，知寶石為燈飾及光污染之害，媽祖拒同行，二人揮別",
+    "witness": "小王子、玫瑰、媽祖（非人）、飛蛾（非人）",
+    "narrator": "敘述者（第三人稱）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 1,
+    "period": "域外",
+    "summary": "小王子攜玫瑰離B614星球旅行，玫瑰缺水，見藍星球而降落",
+    "witness": "小王子、玫瑰",
+    "narrator": "敘述者（第三人稱）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 1,
+    "speaker": "敘述者（轉述小王子與玫瑰）",
+    "period": "當下及其後",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 5,
+    "speaker": "敘述者（轉述小王子）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 6,
+    "speaker": "人物 小王子",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 26,
+    "speaker": "人物 小王子",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 27,
+    "speaker": "人物 媽祖（非人）",
+    "period": "當下及其後",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 18,
+    "referent": "夜空的星星和月亮",
+    "state": "已消失（文本字句：消失了、不見影了）"
+   }
+  ],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 14,
+    "event": "媽祖為澳門守護神；媽祖石像立於小城最高之山"
+   }
+  ],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 1,
+    "source": "聖埃克蘇佩里《小王子》",
+    "changes": "續寫：玫瑰隨行；新增媽祖與飛蛾；星球編號B614（原B612）；降落地為澳門；飛行氣球；寶石為燈飾與光污染；結局二人離去媽祖留守"
+   }
+  ],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺列入": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M14": {
+  "m": "M14",
+  "w": "W22",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "長時段",
+    "summary": "林茂塘船廠商號之羅列",
+    "witness": "我（兒童）",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "追述"
+   },
+   {
+    "id": "E02",
+    "seg": 2,
+    "period": "長時段",
+    "summary": "這區終日有木作之聲，人人能辨",
+    "witness": "我、大耳、小劉、小肥",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "追述"
+   },
+   {
+    "id": "E03",
+    "seg": 3,
+    "period": "長時段",
+    "summary": "一家人之木船行業分工",
+    "witness": "我、大伯、三叔、六嬸、五婆、四姨",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "追述"
+   },
+   {
+    "id": "E04",
+    "seg": 3,
+    "period": "長時段",
+    "summary": "六嬸教我密網疏網之法與密三疏六口訣",
+    "witness": "我、六嬸",
+    "narrator": "人物 六嬸（經敘述者轉述）",
+    "evidential": "無",
+    "carrier": "口傳 嬸甥",
+    "function": "僅被提及",
+    "memory": "追述"
+   },
+   {
+    "id": "E05",
+    "seg": 3,
+    "period": "長時段",
+    "summary": "四姨打纜之技與數十種繩結",
+    "witness": "我、四姨",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "追述"
+   },
+   {
+    "id": "E06",
+    "seg": 4,
+    "period": "長時段",
+    "summary": "爸爸為補船匠，燂船工序，我曾見一次",
+    "witness": "我、我爸",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "追述"
+   },
+   {
+    "id": "E07",
+    "seg": 5,
+    "period": "長時段",
+    "summary": "林茂塘生活狀態：有飽飯、家人太忙",
+    "witness": "我",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "追述"
+   },
+   {
+    "id": "E08",
+    "seg": 5,
+    "period": "長時段",
+    "summary": "爸爸以俗語言子承父業",
+    "witness": "我、我爸爸",
+    "narrator": "人物 我爸爸（敘述者引述）",
+    "evidential": "無",
+    "carrier": "口傳 父子",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E09",
+    "seg": 5,
+    "period": "長時段",
+    "summary": "老者突現，我問候、問是否迷路，老者大笑",
+    "witness": "我、老人（土地公；非人）",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E10",
+    "seg": 14,
+    "period": "長時段",
+    "summary": "老頭拉住我使我動不得，自稱老土",
+    "witness": "我、老土（非人）",
+    "narrator": "敘述者；人物 老土",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E11",
+    "seg": 16,
+    "period": "長時段",
+    "summary": "老土言我能見他、人只見己所欲見，欲贈我物",
+    "witness": "我、老土（非人）",
+    "narrator": "人物 老土（非人）",
+    "evidential": "無",
+    "carrier": "口傳 老土→我",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E12",
+    "seg": 21,
+    "period": "長時段",
+    "summary": "我先想吃食，改口願此地人安居樂業",
+    "witness": "我、老土",
+    "narrator": "敘述者；人物 我",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E13",
+    "seg": 26,
+    "period": "長時段",
+    "summary": "我舉大石二十六分鐘，觸香燭火而鬆手",
+    "witness": "我、老土",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E14",
+    "seg": 31,
+    "period": "長時段",
+    "summary": "老土以二十六分鐘許諾林茂塘興旺二十六年、終因火而衰",
+    "witness": "我、老土（非人）",
+    "narrator": "人物 老土（土地公；非人）",
+    "evidential": "無",
+    "carrier": "口傳 土地公→兒童",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E15",
+    "seg": 32,
+    "period": "長時段",
+    "summary": "老人消失，餘土地公神像",
+    "witness": "我",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E16",
+    "seg": 33,
+    "period": "長時段",
+    "summary": "林茂塘興旺二十六年",
+    "witness": "我（長大後看著）",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E17",
+    "seg": 33,
+    "period": "長時段",
+    "summary": "一九七九年林茂塘火災",
+    "witness": "我（看著）",
+    "narrator": "敘述者（第一人稱，追述）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E18",
+    "seg": 33,
+    "period": "當下",
+    "summary": "敘事當下：我長大後回想那日經歷，名之為夢",
+    "witness": "我（成人）",
+    "narrator": "敘述者（第一人稱）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 5,
+    "speaker": "敘述者（我，兒童）",
+    "period": "長時段之後（我長大時）",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F02",
+    "seg": 20,
+    "speaker": "人物 老土（非人）",
+    "period": "我長大以後",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F03",
+    "seg": 20,
+    "speaker": "人物 老土（非人）",
+    "period": "即時",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 23,
+    "speaker": "人物 我",
+    "period": "長時段（此後）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 31,
+    "speaker": "人物 老土（土地公；非人）",
+    "period": "自故事之日起二十六年，至1979年火災",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F06",
+    "seg": 31,
+    "speaker": "人物 老土（非人）",
+    "period": "不定",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 33,
+    "referent": "林茂塘（船廠區、木屋區）之興旺",
+    "state": "已消失（寬讀；文本字句為因火而衰、無情火災）"
+   }
+  ],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 33,
+    "from": "長時段",
+    "to": "當下",
+    "link": "過渡＋追認＋來歷",
+    "inside": true,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 31,
+    "event": "我舉石二十六分鐘而鬆手（情節內剛過去之事）"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 33,
+    "event": "林茂塘船廠木屋區之興旺與一九七九年火災"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 4,
+    "event": "燂船工序（補船技藝）"
+   },
+   {
+    "id": "R04",
+    "kind": "候選",
+    "seg": 3,
+    "event": "漁網口訣密三疏六、打纜與繩結技藝"
+   }
+  ],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 31,
+    "source": "「山中方七日，世上已千年」典故",
+    "changes": "地點改為林茂塘；時間比例改為二十六分鐘對二十六年；以舉石之久定地方興旺年數；人物改為兒童與土地公"
+   }
+  ],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-時序",
+   "一九九九年回歸": "缺席-時序",
+   "二〇〇二年賭權開放": "缺席-時序",
+   "二〇〇五年世遺列入": "缺席-時序"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "平整",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M15": {
+  "m": "M15",
+  "w": "W11",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "seg_end": 17,
+    "period": "當下",
+    "summary": "八月某日小天鴿與雨雲赴澳門遊玩，錢包落海，吹海水上岸釀災，離去後從新聞見澳門人復原，勸告村內颱風勿再傷人",
+    "witness": "小天鴿、雨雲（非人）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 11,
+    "seg_end": 14,
+    "period": "當下",
+    "summary": "颱風（天鴿）致海水上岸約兩米，新馬路、下環街一帶淹沒，八人喪生，全澳多處停水電",
+    "witness": "小天鴿、雨雲（非人）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E03",
+    "seg": 16,
+    "period": "當下",
+    "summary": "風災後警員、消防員、中央駐澳門部隊官兵與澳門人數日內恢復市容",
+    "witness": "無",
+    "narrator": "敘述者（轉述電視新聞）",
+    "evidential": "從電視新聞知道",
+    "carrier": "書面與媒體 電視新聞",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 1,
+    "speaker": "小天鴿",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 3,
+    "speaker": "小天鴿",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 10,
+    "speaker": "雨雲",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 17,
+    "speaker": "小天鴿",
+    "period": "當下之後",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 17,
+    "event": "澳門風災（當下剛過之事，兩讀）"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 6,
+    "event": "港珠澳大橋全世界跨海距離最長之稱"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 12,
+    "event": "颱風天鴿澳門災情（水位、街區、死亡人數、停水電）"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "不適用",
+   "中西並處": "不適用",
+   "一二·三事件": "不適用",
+   "一九九九年回歸": "不適用",
+   "二〇〇二年賭權開放": "不適用",
+   "二〇〇五年世遺": "不適用"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 4,
+   "present_ref_count": 0,
+   "pretext_count": 0
+  }
+ },
+ "M16": {
+  "m": "M16",
+  "w": "W20",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "seg_end": 39,
+    "period": "當下",
+    "summary": "澳大圍牆下的青蛙立志跳牆，練跳觸電失敗，終由海鷗背過牆",
+    "witness": "青蛙、麻雀、蟬、蜜蜂、蝸牛、小鯽魚、海鷗",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 3,
+    "period": "當下",
+    "summary": "橫琴島上澳門大學所在之地劃地為澳，歸澳門管轄",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E03",
+    "seg": 3,
+    "period": "當下",
+    "summary": "澳大與珠海之間上千米圍牆守衛特區領土，禁止非法交流",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E04",
+    "seg": 40,
+    "period": "當下",
+    "summary": "副文本：圍牆為澳門與珠海分界線，人物不得通過，動物除外",
+    "witness": "無",
+    "narrator": "副文本",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 13,
+    "speaker": "青蛙",
+    "period": "當下之後",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 15,
+    "speaker": "青蛙",
+    "period": "當下之後",
+    "fulfilled": "應驗（變通）"
+   },
+   {
+    "id": "F03",
+    "seg": 22,
+    "speaker": "青蛙",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 30,
+    "speaker": "青蛙",
+    "period": "當下之後",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F05",
+    "seg": 33,
+    "speaker": "海鷗",
+    "period": "當下",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 3,
+    "event": "橫琴島澳門大學校址劃地為澳之建制來歷"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "暗指",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 5,
+   "present_ref_count": 0,
+   "pretext_count": 0
+  }
+ },
+ "M17": {
+  "m": "M17",
+  "w": "W26",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "當下",
+    "summary": "斑鳩濠仔自紅街市起遍尋綠豆不得，往香港途中結交阿海，回澳門路環安德魯餅店同吃葡撻碎，感受澳門的好",
+    "witness": "我（濠仔，斑鳩；非人）；阿海（非人）",
+    "narrator": "敘述者（第一人稱；非人）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 17,
+    "period": "當下",
+    "summary": "以颱風天鴿為比，表不懼風猛；文本未寫其年份與事發",
+    "witness": "無",
+    "narrator": "敘述者（第一人稱；非人）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E03",
+    "seg": 18,
+    "period": "域外",
+    "summary": "墮海中無人島遇阿海，至大嶼山天壇大佛前得僧人所贈綠豆，連吃數日至厭",
+    "witness": "我（濠仔；非人）；阿海（非人）",
+    "narrator": "敘述者（第一人稱；非人）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 1,
+    "speaker": "敘述者（我／濠仔）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 3,
+    "speaker": "人物 我／濠仔",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 15,
+    "speaker": "敘述者（我／濠仔）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 17,
+    "speaker": "敘述者（我／濠仔）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 22,
+    "speaker": "敘述者轉述 我／濠仔 與阿海之約",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F06",
+    "seg": 27,
+    "speaker": "人物 阿海",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F07",
+    "seg": 33,
+    "speaker": "人物 阿海",
+    "period": "當下",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F08",
+    "seg": 33,
+    "speaker": "人物 我／濠仔",
+    "period": "當下",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 17,
+    "event": "颱風天鴿（只有名目，無所講內容）"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺列入": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M18": {
+  "m": "M18",
+  "w": "W12",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "長時段",
+    "summary": "巴羅的大貨船在風雨漆黑之夜接近澳門，德魯與嘉路士拉下風帆",
+    "witness": "巴羅船長、德魯、嘉路士、船員",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E02",
+    "seg": 8,
+    "period": "長時段",
+    "summary": "船自葡萄牙出發航行六個月將抵澳門港口",
+    "witness": "嘉路士（並德魯、巴羅、船員）",
+    "narrator": "人物 嘉路士",
+    "evidential": "無",
+    "carrier": "口傳 船員同儕",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E03",
+    "seg": 13,
+    "period": "長時段",
+    "summary": "澳門島最高的山上無人（尚無燈塔）",
+    "witness": "船長巴羅",
+    "narrator": "人物 船長（經嘉路士轉述）",
+    "evidential": "他記得船長說過",
+    "carrier": "口傳 船長與船員",
+    "function": "情節",
+    "memory": "講述未轉"
+   },
+   {
+    "id": "E04",
+    "seg": 13,
+    "period": "長時段",
+    "summary": "無人之山上強光照亮澳門海面，貨船向澳門駛去",
+    "witness": "嘉路士、船長巴羅、船員",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E05",
+    "seg": 15,
+    "period": "長時段",
+    "summary": "數年後許多人合力在松山建成燈塔",
+    "witness": "許多人（未名）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E06",
+    "seg": 15,
+    "period": "當下",
+    "summary": "古老的燈塔直至今天仍守護需要它的人",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 7,
+    "speaker": "人物 德魯",
+    "time": "當夜",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 8,
+    "speaker": "人物 嘉路士",
+    "time": "當夜",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 12,
+    "speaker": "人物 嘉路士",
+    "time": "數年後",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 14,
+    "speaker": "人物 嘉路士",
+    "time": "數年後",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 15,
+    "from": "長時段",
+    "to": "當下",
+    "link": "過渡＋來歷",
+    "inside": false,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 15,
+    "event": "東望洋燈塔（松山燈塔）之建造來歷；對照本待取：文化局文化遺產網〔東望洋炮台（含聖母雪地殿教堂及燈塔）〕簡介"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "暗指",
+   "中西並處": "暗指",
+   "一二·三事件": "缺席-時序",
+   "一九九九年回歸": "缺席-時序",
+   "賭權開放": "缺席-時序",
+   "世遺列入": "缺席-時序"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "外露",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M19": {
+  "m": "M19",
+  "w": "W18",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "當下",
+    "summary": "當下主線：疫症停課期間我與因賭場關門在家的爸爸媽媽做利是封手工、玩遊戲、做湯丸、聽床前故事（跨1–30）",
+    "witness": "我、爸爸、媽媽",
+    "narrator": "敘述者（我，兒童）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 4,
+    "period": "當下",
+    "summary": "事件線索疫症：學校停課、停課不停學",
+    "witness": "我",
+    "narrator": "敘述者；人物 老師（被引述）",
+    "evidential": "老師說",
+    "carrier": "口傳 師生",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E03",
+    "seg": 8,
+    "period": "當下",
+    "summary": "事件線索疫症：賀特首令所有賭場未來半個月關門，爸爸媽媽不用上班",
+    "witness": "我、爸爸、媽媽",
+    "narrator": "人物 爸爸（間接引語）",
+    "evidential": "爸爸說",
+    "carrier": "口傳 父女",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 8,
+    "speaker": "人物 爸爸",
+    "time": "當下（未來半個月）",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F02",
+    "seg": 13,
+    "speaker": "敘述者（我）",
+    "time": "當下（願望）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 19,
+    "speaker": "敘述者（我）",
+    "time": "當下（願望）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 26,
+    "speaker": "人物 媽媽",
+    "time": "當下（即時）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 27,
+    "speaker": "人物 媽媽",
+    "time": "當下（等會）",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 29,
+    "referent": "賭場的光（映紅夜空）",
+    "state": "已消失（暫時，因賭場關門）"
+   }
+  ],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 8,
+    "event": "疫症期間行政長官令賭場關門半個月"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年歷史城區列入世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 5,
+   "present_ref_count": 1,
+   "pretext_count": 0
+  }
+ },
+ "M20": {
+  "m": "M20",
+  "w": "W03",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "seg_end": 54,
+    "period": "當下",
+    "summary": "元旦日賢智會在澳門旅遊塔遇財雄與米奇，三回合問答米奇勝，會長决定赴大良國治水，大法師預言應驗",
+    "witness": "賢智會會長、會員、財雄、米奇等在場人物",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 3,
+    "period": "域外",
+    "summary": "財雄八歲起學治國之道",
+    "witness": "財雄",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E03",
+    "seg": 4,
+    "period": "域外",
+    "summary": "米奇五歲當國王，三年前救人中毒致遲鈍",
+    "witness": "米奇",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E04",
+    "seg": 6,
+    "period": "域外",
+    "summary": "財雄從前三度敗於米奇",
+    "witness": "財雄、米奇",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E05",
+    "seg": 7,
+    "period": "域外",
+    "summary": "大良國多年水災為患",
+    "witness": "無",
+    "narrator": "人物 米奇",
+    "evidential": "無",
+    "carrier": "口傳 求助者與專家",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E06",
+    "seg": 51,
+    "period": "域外",
+    "summary": "米奇自述中毒後遲鈍與康復，引爸爸之語",
+    "witness": "米奇",
+    "narrator": "人物 米奇（引述爸爸）",
+    "evidential": "爸爸告訴我",
+    "carrier": "口傳 父子",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 2,
+    "speaker": "大法師（敘述者轉述）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 7,
+    "speaker": "米奇",
+    "period": "當下之後",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 8,
+    "speaker": "財雄",
+    "period": "當下之後",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 54,
+    "speaker": "會長",
+    "period": "當下之後",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 51,
+    "event": "米奇中毒致遲鈍（域外）"
+   },
+   {
+    "id": "R02",
+    "kind": "教化",
+    "seg": 52,
+    "event": "財雄三回合之敗（當下，兩讀）"
+   }
+  ],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 2,
+    "source": "寓言龜兔賽跑",
+    "change": "地點改為旅遊塔，賽跑改為爬塔，結局未寫"
+   },
+   {
+    "id": "P02",
+    "seg": 13,
+    "source": "以氣壓計量樓高之問答軶事（文本未名其源，待裁）",
+    "change": "樓改為旅遊塔，答者改為財雄與米奇兩童，裁判判米奇勝"
+   }
+  ],
+  "absence": {
+   "商貿租居": "不適用",
+   "中西並處": "不適用",
+   "一二·三事件": "不適用",
+   "一九九九年回歸": "不適用",
+   "二〇〇二年賭權開放": "不適用",
+   "二〇〇五年世遺": "不適用"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 4,
+   "present_ref_count": 0,
+   "pretext_count": 2
+  }
+ },
+ "M21": {
+  "m": "M21",
+  "w": "W23",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 2,
+    "period": "當下",
+    "summary": "農曆新年前，中學生豆丁與同學考試後尋豆腐花，天神巷老字號等位、新埗頭街店結業、果欄街口店吃到，上長樓斜巷講故事",
+    "witness": "豆丁、同學、嬸嬸",
+    "narrator": "敘述者（第三人稱）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 6,
+    "period": "當下",
+    "summary": "十年前營地大街休憩區之盛況，豆丁幼稚園時在此玩樂、學踏單車",
+    "witness": "豆丁（幼稚園時）",
+    "narrator": "人物 豆丁；敘述者（¶6 插話）",
+    "evidential": "無",
+    "carrier": "口傳 朋輩",
+    "function": "僅被提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E03",
+    "seg": 7,
+    "period": "當下",
+    "summary": "某年澳門城市藝穗節在休憩區演出",
+    "witness": "豆丁（兩讀）",
+    "narrator": "人物 豆丁（間接引語）",
+    "evidential": "無",
+    "carrier": "口傳 朋輩",
+    "function": "僅被提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E04",
+    "seg": 16,
+    "period": "域外",
+    "summary": "豆腐花來歷傳說：漢朝淮南王劉安製成豆腐花",
+    "witness": "無",
+    "narrator": "人物 豆丁（引述我媽）",
+    "evidential": "我媽說啊；有很多傳說",
+    "carrier": "口傳 母子→朋輩",
+    "function": "僅被提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E05",
+    "seg": 18,
+    "period": "當下",
+    "summary": "手工製作豆腐花之工序（阿媽所述）；澳門至今保持手工技藝",
+    "witness": "無",
+    "narrator": "人物 豆丁（引述我阿媽；¶20 自述）",
+    "evidential": "我阿媽說",
+    "carrier": "口傳 母子→朋輩",
+    "function": "僅被提及",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 2,
+    "speaker": "敘述者（轉述豆丁所知）",
+    "period": "當下（農曆新年前）",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F02",
+    "seg": 5,
+    "speaker": "敘述者（轉述豆丁與同學之約）",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 5,
+    "speaker": "敘述者（轉述豆丁與同學之約）",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 11,
+    "speaker": "人物 豆丁",
+    "period": "當下",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 6,
+    "referent": "營地大街休憩區",
+    "state": "已消失"
+   },
+   {
+    "id": "D02",
+    "seg": 10,
+    "referent": "新埗頭街著名的豆腐花食店",
+    "state": "已消失（結業）"
+   }
+  ],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 16,
+    "event": "豆腐（花）來歷傳說——淮南王劉安"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 6,
+    "event": "營地大街休憩區之舊貌與拆除；澳門城市藝穗節"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 18,
+    "event": "手工製作豆腐花技藝"
+   }
+  ],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 12,
+    "source": "疑為流行歌曲〈終於等到你〉（待核）",
+    "changes": "所等對象改為豆腐花，餘以疊句填詞"
+   }
+  ],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺列入": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false
+  }
+ },
+ "M22": {
+  "m": "M22",
+  "w": "W09",
+  "periods": [],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "域外",
+    "summary": "域外主線：六歲鳳鳳立志當作家，爸爸出題編榕樹故事，郊遊得念頭，講《榕樹橋》故事，於幼稚園發表被稱小作家（跨1–31）",
+    "witness": "鳳鳳、爸爸、媽媽、哥哥姐姐、老師、小朋友",
+    "narrator": "敘述者（我）",
+    "evidential": "現在我把鳳鳳編故事的經過原原本本地記下來",
+    "carrier": "書面與媒體 本篇即敘述者所記文字",
+    "function": "情節",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E02",
+    "seg": 9,
+    "period": "域外",
+    "summary": "鳳鳳曾在幼兒院聽老師講過不少小動物為主角之童話",
+    "witness": "鳳鳳",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "口傳 師生",
+    "function": "情節",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E03",
+    "seg": 18,
+    "period": "域外",
+    "summary": "新會縣小鳥天堂由一棵榕樹成林",
+    "witness": "無",
+    "narrator": "人物 爸爸",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施（域外）"
+   },
+   {
+    "id": "E04",
+    "seg": 21,
+    "period": "域外",
+    "summary": "鳳鳳所講故事：很久很久以前小姑娘栽榕樹，榕樹老公公救其於大灰狼，腰彎成橋，名榕樹橋（跨21–28；口述→複講→書面之鏈備記）",
+    "witness": "無",
+    "narrator": "人物 鳳鳳",
+    "evidential": "爸爸，我給你講個故事吧；很久很久以前",
+    "carrier": "口傳 父女（旁聽家人；後向師生再講）",
+    "function": "情節",
+    "memory": "不施（域外）"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 1,
+    "speaker": "人物 鳳鳳",
+    "time": "長大以後（未明年）",
+    "fulfilled": "不可知"
+   },
+   {
+    "id": "F02",
+    "seg": 31,
+    "speaker": "敘述者（我）",
+    "time": "敘事當下之後",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 18,
+    "event": "新會縣小鳥天堂之成林來歷（域外，對照本不適用）"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年歷史城區列入世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": true,
+   "future_count": 2,
+   "present_ref_count": 0,
+   "pretext_count": 0
+  }
+ },
+ "M23": {
+  "m": "M23",
+  "w": "W10",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "長時段",
+    "summary": "很多年前敘述者之友住路環島，家門前石礦場出產石材",
+    "witness": "我（敘述者）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "僅被提及",
+    "memory": "追述"
+   },
+   {
+    "id": "E02",
+    "seg": 1,
+    "period": "長時段",
+    "summary": "路環島上小村落居住不少石匠；石材用於建屋修路",
+    "witness": "我（敘述者）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "追述"
+   },
+   {
+    "id": "E03",
+    "seg": 3,
+    "period": "長時段",
+    "summary": "傳說：石匠每日工作照顧年老媽媽，不愁衣食",
+    "witness": "無（傳說人物）",
+    "narrator": "敘述者",
+    "evidential": "我要說的這個傳說（¶2總標）",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E04",
+    "seg": 4,
+    "period": "長時段",
+    "summary": "傳說：老媽媽夢見小孩般神仙告以家後埋金銀，見七星伴月圖案（夢境）",
+    "witness": "無（傳說人物；夢境）",
+    "narrator": "敘述者；人物 神仙（夢中間接引語）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E05",
+    "seg": 5,
+    "period": "長時段",
+    "summary": "傳說內掌故：譚公爺爺經常化為小孩保護漁民",
+    "witness": "無",
+    "narrator": "人物 有人（經敘述者轉述）",
+    "evidential": "曾經有人告訴她",
+    "carrier": "口傳 有人—老媽媽（關係未明）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E06",
+    "seg": 5,
+    "period": "長時段",
+    "summary": "傳說：老媽媽四處打聽神仙之家累病，認定寶物在譚公廟後",
+    "witness": "無（傳說人物）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E07",
+    "seg": 6,
+    "period": "長時段",
+    "summary": "傳說：老媽媽每日在譚公廟後掘寶不得，大病",
+    "witness": "無（傳說人物）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E08",
+    "seg": 7,
+    "period": "長時段",
+    "summary": "傳說：老媽媽病重，兒子餵藥勸說無效，仍認定廟後有七星伴月寶藏",
+    "witness": "無（傳說人物）",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E09",
+    "seg": 9,
+    "period": "長時段",
+    "summary": "傳說：兒子雕七張石椅圍一石枱之七星伴月置廟後獻母（跨9–10）",
+    "witness": "無（傳說人物）",
+    "narrator": "敘述者；人物 兒子",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E10",
+    "seg": 11,
+    "period": "長時段",
+    "summary": "傳說：老媽媽悔悟貪心迷信，以兒子為寶（跨11–12）",
+    "witness": "無（傳說人物）",
+    "narrator": "敘述者；人物 老媽媽",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E11",
+    "seg": 13,
+    "period": "長時段",
+    "summary": "來歷收結：路環譚公廟後自此多了名為七星伴月之石製枱椅（附於物件與名稱，無親歷者故不計轉錄）",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "名為“七星伴月”",
+    "carrier": "儀式與實物 物件：石製枱椅（附名）",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E12",
+    "seg": 14,
+    "period": "當下",
+    "summary": "當下主線：今天有人修葺石枱椅，七張石椅改成八張，成今天所見之樣",
+    "witness": "有人（修葺者）",
+    "narrator": "副文本（後記）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 5,
+    "speaker": "人物 老媽媽（間接思想）",
+    "time": "長時段（傳說之內其後）",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 8,
+    "speaker": "人物 兒子（間接思想）",
+    "time": "長時段（傳說之內其後）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 10,
+    "speaker": "人物 兒子",
+    "time": "長時段（傳說之內其後）",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 14,
+    "referent": "譚公廟後七星伴月石枱椅（原七張石椅）",
+    "state": "已拆改（改成八張）"
+   }
+  ],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 1,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": false,
+    "status": "有連結"
+   },
+   {
+    "id": "J02",
+    "seg": 13,
+    "from": "長時段",
+    "to": "當下",
+    "link": "過渡",
+    "inside": false,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 12,
+    "event": "老媽媽因夢信寶掘廟後致病（E04、E06、E07）"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 13,
+    "event": "路環譚公廟後七星伴月石製枱椅之來歷"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 5,
+    "event": "譚公化為小孩護漁民之信俗"
+   },
+   {
+    "id": "R04",
+    "kind": "候選",
+    "seg": 1,
+    "event": "路環石礦場與石匠村落"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年歷史城區列入世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "外露",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 3,
+   "present_ref_count": 1,
+   "pretext_count": 0
+  }
+ },
+ "M24": {
+  "m": "M24",
+  "w": "W06",
+  "periods": [
+   "長時段",
+   "當下"
+  ],
+  "single": false,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 2,
+    "period": "長時段",
+    "summary": "一六二二年荷蘭軍在劏狗環登岸，被葡兵擊敗，撤退時被炮彈擊中",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "無（框架：第1段老師在課上講的故事）",
+    "carrier": "口傳 師生",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E02",
+    "seg": 2,
+    "period": "長時段",
+    "summary": "陣亡兵士孤魂在海角遊魂遊蕩，該地經常鬧鬼",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "無",
+    "carrier": "口傳 師生",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E03",
+    "seg": 2,
+    "period": "長時段",
+    "summary": "從前一警察夜巡海角遊魂聞無人之聲喚其換更，狂奔回嚤囉園警察兵營",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "我從小就聽過；從前",
+    "carrier": "口傳 師生",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E04",
+    "seg": 2,
+    "period": "長時段",
+    "summary": "該警察不久後意外身亡",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "傳聞中",
+    "carrier": "口傳 師生",
+    "function": "情節",
+    "memory": "調入情節"
+   },
+   {
+    "id": "E05",
+    "seg": 2,
+    "period": "長時段",
+    "summary": "嚤囉園清真寺墳場葬人不少；賽車跑道曾有車手撞車身亡；鬧鬼傳言傳開",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "無",
+    "carrier": "口傳 師生",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E06",
+    "seg": 2,
+    "period": "長時段",
+    "summary": "好心人在海角遊魂安裝聖母像保佑遊人",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "無",
+    "carrier": "口傳 師生",
+    "function": "提及",
+    "memory": "僅作提及"
+   },
+   {
+    "id": "E07",
+    "seg": 2,
+    "period": "當下",
+    "summary": "後來建通訊博物館時保留砲台，沿水塘修建休閒場所，開小徑通水塘，遊人漸多",
+    "witness": "無",
+    "narrator": "人物 老師",
+    "evidential": "無",
+    "carrier": "口傳 師生",
+    "function": "提及",
+    "memory": "不施"
+   },
+   {
+    "id": "E08",
+    "seg": 1,
+    "seg_range": "1-7",
+    "period": "當下",
+    "summary": "暑假小強帶新犬往海角遊魂，犬狂吠，小強憶鬼故而驚奔夜夢；媽媽釋為爸爸叫喚與風聲；後見路牌作海角遊雲",
+    "witness": "我（小強）、媽媽、爸爸、鬼靈精",
+    "narrator": "敘述者（我，小強）",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 6,
+    "speaker": "人物 媽媽",
+    "period": "當下",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [
+   {
+    "id": "D01",
+    "seg": 6,
+    "referent": "街名「海角遊魂」路牌",
+    "state": "已拆改"
+   },
+   {
+    "id": "D02",
+    "seg": 1,
+    "referent": "髮夾灣的一棟大廈",
+    "state": "荒廢（三值無對應，存疑）"
+   }
+  ],
+  "junctions": [
+   {
+    "id": "J01",
+    "seg": 2,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡＋來歷",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J02",
+    "seg": 2,
+    "from": "當下",
+    "to": "長時段",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J03",
+    "seg": 2,
+    "from": "長時段",
+    "to": "當下",
+    "link": "過渡",
+    "inside": true,
+    "status": "有連結"
+   },
+   {
+    "id": "J04",
+    "seg": 3,
+    "from": "長時段",
+    "to": "當下",
+    "link": "追認",
+    "inside": true,
+    "status": "有連結"
+   }
+  ],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 6,
+    "event": "海角遊魂鬧鬼傳言與鬼故事"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 2,
+    "event": "一六二二年葡荷之戰（劏狗環登岸）"
+   },
+   {
+    "id": "R03",
+    "kind": "候選",
+    "seg": 2,
+    "event": "海角遊魂聖母像之來歷"
+   },
+   {
+    "id": "R04",
+    "kind": "候選",
+    "seg": 2,
+    "event": "馬交石炮台保留與通訊博物館建設、水塘小徑開通"
+   },
+   {
+    "id": "R05",
+    "kind": "候選",
+    "seg": 6,
+    "event": "街名海角遊魂／海角遊雲之來歷與改名"
+   },
+   {
+    "id": "R06",
+    "kind": "候選",
+    "seg": 2,
+    "event": "嚤囉園清真寺墳場；賽車跑道車手事故"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "暗指",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "selective_transcription": false,
+   "suture": "平整",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 1,
+   "present_ref_count": 1,
+   "pretext_count": 0
+  }
+ },
+ "M25": {
+  "m": "M25",
+  "w": "W02",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "period": "當下",
+    "summary": "當下主線：小肥豬得神燈，北風與太陽由比試到合力擊退超級颱風，成為守護東望洋山的英雄（跨1–28）",
+    "witness": "小肥豬、老人、燈神寶寶（非人）、北風（非人）、太陽（非人）、小白兔、肥貓貓、超級颱風（非人）、小動物們",
+    "narrator": "敘述者",
+    "evidential": "聽說",
+    "carrier": "口傳（聽說；關係未明）",
+    "function": "情節",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 15,
+    "speaker": "人物 小肥豬",
+    "time": "當下（很快）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 18,
+    "speaker": "人物 小肥豬",
+    "time": "當下（條件式）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 19,
+    "speaker": "人物 超級颱風",
+    "time": "當下（即時）",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 22,
+    "speaker": "人物 北風和太陽（間接思想）",
+    "time": "當下（條件式）",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 28,
+    "speaker": "敘述者",
+    "time": "當下之後（從此）",
+    "fulfilled": "不可知"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "教化",
+    "seg": 27,
+    "event": "北風與太陽以前為比本領而爭吵累及他人"
+   },
+   {
+    "id": "R02",
+    "kind": "候選",
+    "seg": 3,
+    "event": "孫中山紀念館之建築特色（有阿拉伯特色）"
+   }
+  ],
+  "pretext": [
+   {
+    "id": "P01",
+    "seg": 7,
+    "source": "寓言《北風與太陽》",
+    "changes": "人物加小肥豬為評判、路人改為阿拉伯寶寶；地點移至東望洋山；情節由脫衣比試兩敗轉為趕壞蛋、合抗颱風；結局由太陽勝改為二者團結合作成英雄"
+   },
+   {
+    "id": "P02",
+    "seg": 6,
+    "source": "歌曲：電視劇《射鵰英雄傳》主題曲（林穆主唱，作者提示註）",
+    "changes": "引唱，未改寫；作者提示註出處"
+   },
+   {
+    "id": "P03",
+    "seg": 7,
+    "source": "武俠劇／小說之武功名目（降龍十八掌、九陽神功、七傷拳、崆峒派）",
+    "changes": "移植為北風、太陽、超級颱風之本領"
+   }
+  ],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年歷史城區列入世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 5,
+   "present_ref_count": 0,
+   "pretext_count": 3
+  }
+ },
+ "M26": {
+  "m": "M26",
+  "w": "W05",
+  "periods": [
+   "當下"
+  ],
+  "single": true,
+  "events": [
+   {
+    "id": "E01",
+    "seg": 1,
+    "seg_range": "1-8",
+    "period": "當下",
+    "summary": "二龍喉公園白毛小妖怪搗亂，動物請出守護女神，查明其為山上英雄樹之子，脫毛現為種子栽於園中，惡作劇止",
+    "witness": "黑熊BOBO爺爺、貓貓、孔雀小姐、烏龜爺爺、猴子大王、女神、小妖怪們、公園所有動物",
+    "narrator": "敘述者",
+    "evidential": "話説",
+    "carrier": "無來源",
+    "function": "情節",
+    "memory": "不施"
+   },
+   {
+    "id": "E02",
+    "seg": 8,
+    "period": "當下",
+    "summary": "種子多年後長成高大的英雄樹，守護二龍喉公園、小動物與小朋友",
+    "witness": "無",
+    "narrator": "敘述者",
+    "evidential": "無",
+    "carrier": "無來源",
+    "function": "提及",
+    "memory": "不施"
+   }
+  ],
+  "future": [
+   {
+    "id": "F01",
+    "seg": 3,
+    "speaker": "人物 孔雀小姐",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F02",
+    "seg": 5,
+    "speaker": "人物 猴子大王",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F03",
+    "seg": 8,
+    "speaker": "人物 小妖怪們",
+    "period": "當下",
+    "fulfilled": "應驗"
+   },
+   {
+    "id": "F04",
+    "seg": 8,
+    "speaker": "人物 小妖怪們",
+    "period": "當下",
+    "fulfilled": "未應驗"
+   },
+   {
+    "id": "F05",
+    "seg": 8,
+    "speaker": "人物 女神",
+    "period": "當下→多年後",
+    "fulfilled": "應驗"
+   }
+  ],
+  "present_ref": [],
+  "junctions": [],
+  "translation": [
+   {
+    "id": "R01",
+    "kind": "候選",
+    "seg": 8,
+    "event": "二龍喉公園英雄樹（木棉）之來歷（文本自設）"
+   }
+  ],
+  "pretext": [],
+  "absence": {
+   "商貿租居": "缺席-選擇性",
+   "中西並處": "缺席-選擇性",
+   "一二·三事件": "缺席-選擇性",
+   "一九九九年回歸": "缺席-選擇性",
+   "二〇〇二年賭權開放": "缺席-選擇性",
+   "二〇〇五年世遺": "缺席-選擇性"
+  },
+  "file": {
+   "transcription": false,
+   "retell": 0,
+   "selective_transcription": false,
+   "suture": "不適用",
+   "void_points": 0,
+   "no_registry": false,
+   "future_count": 5,
+   "present_ref_count": 0,
+   "pretext_count": 0
+  }
+ }
+}
