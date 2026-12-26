@@ -12881,7 +12881,7 @@
     "repeat": 7,
     "attach": true,
     "return": "慣常",
-    "place_sense": "成地方",
+    "place_sense": "未成地方（缺反覆書寫：全篇單一場景，不相連段落叢計一）",
     "altered": "無",
     "list": "無",
     "list_mode": "不適用",
@@ -12984,7 +12984,6 @@
    "n_unlocatable": 0,
    "place_sense": true,
    "places_made": [
-    "L01",
     "L03"
    ],
    "n_backdrop": 1,
